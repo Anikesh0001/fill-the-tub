@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fill the Tub</title><meta name="description" content="The tap is broken, so the whole world is filling one bathtub by hand. Your phone becomes a glass of water. Get up, walk 20 steps, don't spill.">
+<meta property="og:title" content="Fill the Tub"><meta property="og:description" content="The whole world is filling one bathtub, one glass at a time. You have to get up and carry yours."><meta property="og:image" content="https://fillthetub.pages.dev/og.jpg"><meta property="og:url" content="https://fillthetub.pages.dev/"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#7d5548">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 14h28v3a9 9 0 0 1-9 9H11a9 9 0 0 1-9-9z' fill='%23124a3f'/%3E%3Cpath d='M6 14V7a4 4 0 0 1 8 0' fill='none' stroke='%23c3923a' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/ys.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"></head>
+<body data-at="home">
+<div class="room" aria-hidden="true"><div class="pic"><div class="lv" id="la"></div><div class="lv" id="lb"></div></div></div>
+<canvas id="gl" aria-hidden="true"></canvas><canvas id="wet" aria-hidden="true"></canvas>
+<main>
+<section class="home">
+  <header><h1>Help fill this bathtub.</h1><p>The tap is broken. So it’s being filled by hand, by strangers, one glass at a time. Get up and carry yours.</p></header>
+  <div class="go"><button class="big" id="fill">Fill a glass</button><p class="tiny">Your phone becomes the glass. Walk 20 real steps. It spills.</p></div>
+  <aside class="scan"><img src="img/qr.svg" alt="QR code for fillthetub.pages.dev" width="148" height="148"><p><b>Scan to carry it on your phone.</b> It becomes the glass, and you really walk.</p><button class="plain" id="mouse">Use my mouse instead</button></aside>
+  <p class="tally" id="tally" aria-live="polite"></p>
+</section>
+<section class="walk" aria-live="polite">
+  <p class="say" id="say"></p><p class="num" id="num" hidden></p><p class="sub" id="sub"></p>
+  <div class="low"><p class="ml"><b id="ml">250</b> ml left</p><button class="big" id="pour" hidden>Pour it in</button><button class="plain" id="hand" hidden>Carry it by hand instead</button><button class="plain" id="stop">Put it down</button></div>
+</section>
+<section class="done">
+  <div class="card"><h2 id="got"></h2><p id="gotp"></p><div class="row"><button class="big" id="again">Carry another</button><button class="big alt" id="share">Share</button></div><p class="tiny" id="late" role="status"></p></div>
+</section>
+</main>
+<section class="book"><div class="in">
+  <h2 id="bookh">The tub so far</h2><dl id="facts"></dl>
+  <div class="two"><div><h3>Carried by country</h3><ol id="lands"></ol></div><div><h3>Last few glasses</h3><ul id="feed"></ul></div></div>
+  <h3>How it works</h3>
+  <p>The tub holds 267.9 litres, measured from the 3D model. Your glass starts with 250 ml. Your phone’s motion sensor tilts and shakes the water, and a glass that wide really does slosh about three times a second. Walk badly and it spills. Steps are counted from the same sensor.</p>
+  <p>Can’t walk right now, or your phone won’t share its sensor? You can carry it by hand, with a finger or a mouse. That counts too, and the tally says how many people walked.</p>
+  <p>Look where you’re going. Not near stairs, roads or a real bathtub.</p>
+  <p class="foot">We keep the amount, the time and your country. No name, no account, no motion data. Made by <a href="https://anikesh.me">Anikesh</a>. Materials and room light from Poly Haven.</p>
+</div></section>
+<script type="module" src="app.js"></script></body></html>

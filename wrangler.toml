@@ -1,0 +1,8 @@
+name = "fillthetub"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "fillthetub"
+database_id = "c604855b-6615-4077-b8fe-e6a19dd0a069"
